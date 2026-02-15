@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E5E7EB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tvHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hello Nurse!"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Search Patient -->
+        <EditText
+            android:id="@+id/etSearchPatient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search Patient by Bed Name"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:drawableStart="@android:drawable/ic_menu_search"
+            android:drawablePadding="10dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#212121"
+            android:textColorHint="#757575" />
+
+        <!-- Wards Section (unchanged) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="4"
+            android:layout_marginBottom="16dp">
+
+            <!-- Ward 1 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ward 1"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:background="#FFFFFF"
+                    android:padding="16dp"
+                    android:gravity="center"
+                    android:layout_marginBottom="4dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="4 Patients"
+                    android:textSize="12sp"
+                    android:textColor="#757575" />
+            </LinearLayout>
+
+            <!-- Ward 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ward 2"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:background="#FFFFFF"
+                    android:padding="16dp"
+                    android:gravity="center"
+                    android:layout_marginBottom="4dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="6 Patients"
+                    android:textSize="12sp"
+                    android:textColor="#757575" />
+            </LinearLayout>
+
+            <!-- Ward 3 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ward 3"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:background="#FFFFFF"
+                    android:padding="16dp"
+                    android:gravity="center"
+                    android:layout_marginBottom="4dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="5 Patients"
+                    android:textSize="12sp"
+                    android:textColor="#757575" />
+            </LinearLayout>
+
+            <!-- Ward 4 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ward 4"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:background="#FFFFFF"
+                    android:padding="16dp"
+                    android:gravity="center"
+                    android:layout_marginBottom="4dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3 Patients"
+                    android:textSize="12sp"
+                    android:textColor="#757575" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 3D Robot Model WebView -->
+        <WebView
+            android:id="@+id/robot3DWebView"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="24dp"
+            android:background="#FFFFFF"
+            android:elevation="6dp" />
+
+        <!-- Upcoming Events / Stream Button -->
+        <Button
+            android:id="@+id/btnUpcomingStream"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#3B82F6"
+            android:padding="20dp"
+            android:text=" Stream"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Patient Links -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Patient Links"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Bed Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Ward 1 Beds -->
+            <Button
+                android:id="@+id/btnBO01"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BO01"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btnBO02"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BO02"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Ward 2 Beds -->
+            <Button
+                android:id="@+id/btnBO03"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BO03"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btnBO04"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BO04"
+                android:backgroundTint="#E0E0E0"
+                android:textColor="#212121"
+                android:layout_marginBottom="8dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
